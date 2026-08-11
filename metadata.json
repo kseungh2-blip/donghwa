@@ -1,0 +1,6 @@
+{
+  "name": "동화청과 | 가락동 대표 농산물 경매회사",
+  "description": "가락시장 대표 농산물 경매법인 동화청과의 프리미엄 브랜드 홈페이지 및 산지 이야기 매거진",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

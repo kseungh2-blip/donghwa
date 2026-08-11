@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-paper: #FCFBF7;
+    --text-primary: #1A1A1A;
+    --text-muted: #6B6658;
+    --text-faded: #8C887D;
+    --forest-green: #2D5A27;
+    --border-editorial: #E5E2D9;
+    --border-strong: #D1CDC2;
+  }
+
+  body {
+    background-color: var(--bg-paper);
+    color: var(--text-primary);
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, .font-serif-editorial {
+    font-family: 'Cormorant Garamond', 'Noto Serif KR', Georgia, serif;
+  }
+}
+
+.font-serif-kr {
+  font-family: 'Noto Serif KR', 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-serif-display {
+  font-family: 'Playfair Display', 'Cormorant Garamond', serif;
+}
+
